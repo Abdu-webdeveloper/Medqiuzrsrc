@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microbiology | Pharmacy Year 2 | MedQuiz</title>
+    <link rel="stylesheet" href="6style.css">
+</head>
+<body>
+    <!-- Protection overlay -->
+    <div id="protection-overlay" class="protection-overlay" style="display:none;">
+        <div class="protection-modal">
+            <h3>🔒 Access Required</h3>
+            <p>Please login to access this content</p>
+            <button onclick="window.location.href='../../dashboard.html'" class="btn btn-primary">Go to Dashboard</button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="dashboard-header">
+        <div class="header-content">
+            <span>Microbiology</span>
+            <div class="header-subtitle">Pharmacy → Year 2 → Session 1</div>
+        </div>
+        <button onclick="goBackToSession1()" class="logout-btn">Back to Session 1</button>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="dashboard-container">
+        <div class="breadcrumb">
+            <a href="../../dashboard.html">Dashboard</a>
+            <span class="separator">></span>
+            <a href="../pharmacy.html">Pharmacy</a>
+            <span class="separator">></span>
+            <a href="../year2.html">Year 2</a>
+            <span class="separator">></span>
+            <a href="../session1.html">Session 1</a>
+            <span class="separator">></span>
+            <span>Microbiology</span>
+        </div>
+
+        <!-- Overview -->
+        <div class="department-overview">
+            <div class="overview-card">
+                <h2>🦠 Microbiology</h2>
+                <p>Study of microorganisms including bacteria, viruses, fungi, and parasites. Covers microbial structure, pathogenesis, host-microbe interactions, and control methods including antibiotics and sterilization techniques.</p>
+                <div class="subject-stats">
+                    <div class="stat">
+                        <div class="stat-number">6</div>
+                        <div class="stat-label">Parts</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Questions</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Complete</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Parts -->
+        <div class="category-title">
+            <span>📚</span> Course Parts
+        </div>
+        <div class="parts-grid">
+            <a href="microbiology.html" class="part-card">
+                <div class="part-header">
+                    <h4>microbiology  session over all</h4>
+                    <div class="part-badge">Available</div>
+                </div>
+                <p>Microbiology fundamentals, germ theory, bacterial cell structure, Gram staining, and classification</p>
+                <div class="part-info">
+                    <span>🦠 detailed explanation</span>
+                    <span>⏱️ 45 minutes</span>
+                </div>
+            </a>
+        <div class="parts-grid">
+            <a href="microbiology-part1.html" class="part-card">
+                <div class="part-header">
+                    <h4>Part 1: Introduction & Bacterial Structure</h4>
+                    <div class="part-badge">Available</div>
+                </div>
+                <p>Microbiology fundamentals, germ theory, bacterial cell structure, Gram staining, and classification</p>
+                <div class="part-info">
+                    <span>🦠 40 Questions</span>
+                    <span>⏱️ 45 minutes</span>
+                </div>
+            </a>
+
+            <a href="microbiology-part2.html" class="part-card">
+                <div class="part-header">
+                    <h4>Part 2: Bacterial Growth & Metabolism</h4>
+                    <div class="part-badge">Available</div>
+                </div>
+                <p>Bacterial reproduction, growth phases, metabolic requirements, and genetic variation mechanisms</p>
+                <div class="part-info">
+                    <span>🦠 40 Questions</span>
+                    <span>⏱️ 45 minutes</span>
+                </div>
+            </a>
+
+            <a href="microbiology-part3.html" class="part-card">
+                <div class="part-header">
+                    <h4>Part 3: Microbial Control & Antibiotics</h4>
+                    <div class="part-badge">Available</div>
+                </div>
+                <p>Sterilization methods, disinfectants, antimicrobial mechanisms, and antibiotic classes</p>
+                <div class="part-info">
+                    <span>🦠 40 Questions</span>
+                    <span>⏱️ 45 minutes</span>
+                </div>
+            </a>
+
+            <a href="microbiology-part4.html" class="part-card">
+                <div class="part-header">
+                    <h4>Part 4: Host-Microbe Interactions & Immunology</h4>
+                    <div class="part-badge">Available</div>
+                </div>
+                <p>Normal flora, innate and adaptive immunity, vaccines, and host defense mechanisms</p>
+                <div class="part-info">
+                    <span>🦠 40 Questions</span>
+                    <span>⏱️ 45 minutes</span>
+                </div>
+            </a>
+
+            <a href="microbiology-part5.html" class="part-card">
+                <div class="part-header">
+                    <h4>Part 5: Pathogenic Bacteria & Diagnostic Methods</h4>
+                    <div class="part-badge">Available</div>
+                </div>
+                <p>Staphylococcus, Streptococcus, Enterococcus species, laboratory diagnosis, and virulence factors</p>
+                <div class="part-info">
+                    <span>🦠 40 Questions</span>
+                    <span>⏱️ 45 minutes</span>
+                </div>
+            </a>
+
+            <a href="microbiology-part6.html" class="part-card">
+                <div class="part-header">
+                    <h4>Part 6: Comprehensive Microbiology Review</h4>
+                    <div class="part-badge">Available</div>
+                </div>
+                <p>Mixed questions covering all microbiology topics including virology, mycology, and parasitology basics</p>
+                <div class="part-info">
+                    <span>🦠 40 Questions</span>
+                    <span>⏱️ 45 minutes</span>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- Include auth.js first -->
+    <script src="../../auth.js"></script>
+    <!-- Include your general script -->
+    <script src="../../script.js"></script>
+    <script>
+        // Show protection overlay if not authenticated
+        document.addEventListener('DOMContentLoaded', function() {
+            if (!window.authSystem || !window.authSystem.isAuthenticated()) {
+                document.getElementById('protection-overlay').style.display = 'flex';
+            } else {
+                document.getElementById('protection-overlay').style.display = 'none';
+            }
+        });
+
+        function goBackToSession1() {
+            window.location.href = '../session1.html';
+        }
+    </script>
+</body>
+</html>
